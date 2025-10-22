@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>PhET Plate Tectonics Simulation</title>
+  <script src="https://cjrtnc.leaningtech.com/2.3.1/cheerpj.js"></script>
+  <style>
+    html, body {height:100%; margin:0; background:#222; color:#fff;}
+    #loading {display:flex; align-items:center; justify-content:center; height:100%; font-family:sans-serif;}
+  </style>
+</head>
+<body>
+  <div id="loading">Loading simulation… please wait.</div>
+  <script>
+    cheerpjInit().then(() => cheerpjRunJar("plate-tectonics_en.jar"));
+  </script>
+</body>
+</html>
